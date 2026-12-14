@@ -1,0 +1,9 @@
+id = "wesenseged/pagume-nt"
+name = "Pagume"
+version = "1.0.0"
+plugin_api = 3
+author = "Abenezer Wesenseged"
+
+[[widget]]
+id = "pagume"
+entry = "widget.luau"
