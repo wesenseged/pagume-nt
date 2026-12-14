@@ -1,7 +1,7 @@
 id = "wesenseged/pagume-nt"
 name = "Pagume"
 version = "1.0.0"
-plugin_api = 3
+plugin_api = 43
 author = "Abenezer Wesenseged"
 license = "GPL-3.0"
 tags = ["Ethiopia", "Calendar", "time"]
