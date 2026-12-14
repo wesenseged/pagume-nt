@@ -3,7 +3,9 @@ name = "Pagume"
 version = "1.0.0"
 plugin_api = 3
 author = "Abenezer Wesenseged"
+license = "GPL-3.0"
+tags = ["Ethiopia", "Calendar", "time"]
 
 [[widget]]
-id = "pagume"
+id = "pagume-nt"
 entry = "widget.luau"
