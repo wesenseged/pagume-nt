@@ -1,0 +1,20 @@
+{
+	"settings": {
+		"day_color": {
+			"description": "Color for the day text",
+			"label": "Day Color"
+		},
+		"date_color": {
+			"description": "Color for the date text",
+			"label": "Date Color"
+		},
+		"font_path": {
+			"description": "Select font file for day and date",
+			"label": "Font"
+		},
+		"geez_number": {
+			"description": "Ge'ez number ",
+			"label": "Ge'ez Number"
+		}
+	}
+}

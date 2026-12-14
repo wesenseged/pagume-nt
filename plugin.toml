@@ -2,10 +2,39 @@ id = "wesenseged/pagume-nt"
 name = "Pagume"
 version = "1.0.0"
 plugin_api = 43
+icon = "calendar"
 author = "Abenezer Wesenseged"
 license = "GPL-3.0"
 tags = ["Ethiopia", "Calendar", "time"]
 
-[[widget]]
+[[settings]]
+key = "day_color"
+type = "color"
+label_key = "settings.day_color.label"
+description_key = "settings.day_color.description"
+default = "#FFFFFF"
+
+[[settings]]
+key = "date_color"
+type = "color"
+label_key = "settings.date_color.label"
+description_key = "settings.date_color.description"
+default = "#FFFFFF"
+
+[[settings]]
+key = "font_path"
+type = "file"
+label_key = "settings.font.label"
+description_key = "settings.font.description"
+defaut = ""
+
+[[settings]]
+key = "geez_number"
+type = "bool"
+label_key = "settings.geez_number.label"
+description_key = "settings.geez_number.description"
+default = false
+
+[[desktop_widget]]
 id = "pagume-nt"
 entry = "widget.luau"
