@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2026 Abenezer Wesenseged wseged@proton.me
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+[[plugin]]
+id = "wesenseged/pagume-nt"
+name = "Pagume"
+description = "Ethiopian calendar widget for Noctalia."
+plugin_api = 43
+version = "1.0.0"
+author = "wesenseged"
+license = "GPL-3.0-or-later"
+icon = "calendar"
+deprecated = false
+tags = ["Ethiopia", "Calendar", "time"]
