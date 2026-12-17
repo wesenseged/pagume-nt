@@ -1,5 +1,10 @@
+# SPDX-FileCopyrightText: 2026 Abenezer Wesenseged wseged@proton.me
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 id = "wesenseged/pagume-nt"
 name = "Pagume"
+description = "Ethiopian calendar widget for noctalia."
 version = "1.0.0"
 plugin_api = 43
 icon = "calendar"
@@ -7,34 +12,34 @@ author = "Abenezer Wesenseged"
 license = "GPL-3.0"
 tags = ["Ethiopia", "Calendar", "time"]
 
-[[settings]]
+[[desktop_widget]]
+id = "desktop"
+entry = "widget.luau"
+
+[[desktop_widget.setting]]
 key = "day_color"
 type = "color"
 label_key = "settings.day_color.label"
 description_key = "settings.day_color.description"
 default = "#FFFFFF"
 
-[[settings]]
+[[desktop_widget.setting]]
 key = "date_color"
 type = "color"
 label_key = "settings.date_color.label"
 description_key = "settings.date_color.description"
 default = "#FFFFFF"
 
-[[settings]]
-key = "font_path"
-type = "file"
-label_key = "settings.font.label"
-description_key = "settings.font.description"
-defaut = ""
+[[desktop_widget.setting]]
+key = "font_family"
+type = "select"
+label_key = "settings.font_family.label"
+default = "./fonts/Loga-Bold.ttf"
+options = [{ value = "/fonts/Loga-Bold.ttf", label_key = "fonts.loga_bold" }, { value = "/fonts/Balderasu-Regular.ttf", label_key = "fonts.balderasu" }, { value = "/fonts/Tayitu.ttf", label_key = "fonts.tayitu" }]
 
-[[settings]]
+[[desktop_widget.setting]]
 key = "geez_number"
 type = "bool"
 label_key = "settings.geez_number.label"
 description_key = "settings.geez_number.description"
 default = false
-
-[[desktop_widget]]
-id = "pagume-nt"
-entry = "widget.luau"
